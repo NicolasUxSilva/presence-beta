@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #f7f6f2; color: #242424; font-family: Arial, Helvetica, sans-serif; }
+button, textarea, input { font: inherit; }
+button { cursor: pointer; }
+.shell { max-width: 1180px; margin: 0 auto; padding: 28px 24px 60px; }
+.card { background: white; border: 1px solid #e8e6df; border-radius: 20px; }
+.muted { color: #777b75; }
+.green { color: #263f39; }
+.btn { background: #263f39; color: white; padding: 12px 17px; border-radius: 12px; font-weight: 600; border: 0; }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+textarea { width: 100%; min-height: 130px; border: 1px solid #dddcd5; border-radius: 13px; padding: 14px; resize: vertical; outline-color: #789087; }
+@media (max-width: 700px) { .shell { padding: 18px 14px 40px; } }
+
+a { color: inherit; text-decoration: none; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; transition: background .15s; }
+.btn:hover:not(:disabled) { background: #1d322d; }
+.btn-ghost { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; padding: 11px 16px; border-radius: 12px; font-weight: 600; border: 1px solid #dddcd5; background: white; color: #263f39; transition: border-color .15s; }
+.btn-ghost:hover { border-color: #9eafa5; }
+.btn-danger { background: #8c2f23; color: white; padding: 12px 17px; border-radius: 12px; font-weight: 600; border: 0; }
+.btn-danger:disabled { opacity: .55; cursor: not-allowed; }
+.label { display: block; font-size: .8rem; font-weight: 600; margin-bottom: .35rem; color: #3b3f3a; }
+.input, select.input { width: 100%; border: 1px solid #dddcd5; border-radius: 12px; padding: 11px 13px; background: white; outline-color: #789087; }
+.eyebrow { font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: #777b75; }
+.prose-presence { line-height: 1.75; color: #33362f; }
+.prose-presence p { margin: 0 0 1rem; }
+.prose-presence h2 { font-size: 1.15rem; font-weight: 600; color: #263f39; margin: 1.6rem 0 .6rem; }
+.prose-presence ul { margin: 0 0 1rem; padding-left: 1.2rem; list-style: disc; }
+.prose-presence li { margin: .3rem 0; }
+.prose-presence strong { color: #242424; }
+:focus-visible { outline: 2px solid #789087; outline-offset: 2px; }
